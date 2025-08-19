@@ -1,0 +1,3 @@
+axios its propular javascript libary for making  http  request and its commonly  used in react appilication  for 
+-config is a predifined object  with keys (method ,url , data , headers)                                                                                                       
+http response using axios  will alwayys returns an object with predifined keys (data )( servsr, response ),(staus)
